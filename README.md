@@ -75,4 +75,3 @@ Fără variabilele Stripe, interfața prezintă un mesaj de configurare și nu s
 ## TLS și găzduire
 
 Poți termina TLS direct în Node setând `TLS_KEY_PATH` și `TLS_CERT_PATH`, sau la un reverse proxy HTTPS. Pentru proxy, transmite `X-Forwarded-Proto: https`, setează `APP_BASE_URL` și limitează accesul la portul intern. Baza JSON este destinată prototipurilor și unei singure instanțe; pentru mai multe instanțe, folosește PostgreSQL și backup-uri.
-# alaturi

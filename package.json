@@ -1,0 +1,12 @@
+{
+  "name": "alaturi-neighborhood-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alături — comunitate locală pentru ajutor și împrumut între vecini",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
