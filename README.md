@@ -10,7 +10,7 @@ Necesită Docker Desktop sau Docker Engine cu Docker Compose v2.
 docker compose up --build -d
 ```
 
-Deschide [http://localhost:4173](http://localhost:4173). Clientul web și API-ul rulează împreună în containerul `app`; datele persistă în `.data/alaturi.json`, montat din proiect și păstrat la recrearea containerului. Imaginea este construită fără conturi sau date locale. Pentru oprire:
+Deschide [http://localhost:4173](http://localhost:4173). Clientul web și API-ul rulează împreună în containerul `app`; datele persistă în `.data/alaturi.json`, montat din proiect și păstrat la recrearea containerului. Există un container dedicat `db` care montează `.data` și care trebuie pornit pentru datele să fie disponibile în containerul `app`. Imaginea este construită fără conturi sau date locale. Pentru oprire:
 
 ```bash
 docker compose down

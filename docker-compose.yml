@@ -1,4 +1,10 @@
 services:
+  db:
+    image: alpine:3.20
+    command: ["tail","-f","/dev/null"]
+    restart: unless-stopped
+    volumes:
+      - ./.data:/data
   app:
     build:
       context: .
